@@ -1,0 +1,22 @@
+[
+  {
+    "hash": "111aaaa",
+    "subject": "feat(api): add cursor pagination to orders endpoint",
+    "body": "Supports limit and cursor query parameters with deterministic sorting."
+  },
+  {
+    "hash": "222bbbb",
+    "subject": "fix(auth): revoke stale session tokens on password reset",
+    "body": "Clears active refresh tokens whenever the user updates their password."
+  },
+  {
+    "hash": "333cccc",
+    "subject": "perf(search): cache normalized query tokens in memory",
+    "body": "Reduces repeated regex compilation during high-volume lookups."
+  },
+  {
+    "hash": "444dddd",
+    "subject": "docs(release): document semantic versioning bump policy",
+    "body": "Explains major, minor, and patch release rules for maintainers."
+  }
+]
